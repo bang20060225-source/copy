@@ -56,6 +56,17 @@ h3 {
   border-radius: 20px;
 }
 
+button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 12px;
+  background-color: #ece8fb;
+  color: #6b4fc8;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
 h1{
     font-size: 24px
 }
