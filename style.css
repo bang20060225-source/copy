@@ -48,8 +48,12 @@ body {
 }
 
 h3 {
-  display: inline;
+  display: inline-block;
   font-size: 14px;
+  margin: 0 0 10px;
+  padding: 6px 14px;
+  background-color: #e9d2f7;
+  border-radius: 20px;
 }
 
 h1{
